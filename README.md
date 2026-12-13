@@ -80,15 +80,15 @@ Before getting started, ensure you have the following installed:
 .
 ├── pom.xml                  # Maven build configuration (Spring Boot + OWASP scan)
 ├── Dockerfile               # Docker image definition
-├── azure-pipelines.yml      # Azure DevOps pipeline example
-├── .github/                 # GitHub Actions workflows (add your own)
-├── Jenkinsfile              # Jenkins pipeline (add your own)
-├── .gitlab-ci.yml           # GitLab CI pipeline (add your own)
-└── src/
-    └── main/
-        └── java/
-            └── com/example/ # Spring Boot application source
+├── azure-pipelines.yml      # Azure DevOps pipeline example (starter)
+├── src/
+│   └── main/
+│       └── java/
+│           └── com/example/ # Spring Boot application source
+└── target/                  # Build output (gitignored)
 ```
+
+> **Your task:** Add your own pipeline files — `.github/workflows/ci-cd.yml` (GitHub Actions), `Jenkinsfile` (Jenkins), or `.gitlab-ci.yml` (GitLab CI). See the [Tool-Specific Guides](#tool-specific-guides) section for templates.
 
 ---
 
@@ -97,8 +97,8 @@ Before getting started, ensure you have the following installed:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Hassan-Eid-Hassan/java.git
-cd java
+git clone https://github.com/Hassan-Eid-Hassan/java-app.git
+cd java-app
 ```
 
 ### 2. Build with Maven
