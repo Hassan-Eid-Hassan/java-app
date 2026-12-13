@@ -1,4 +1,4 @@
-# CI/CD Pipeline Learning Lab
+# CI/CD Java App Pipeline Learning Lab
 
 > A hands-on repository for DevOps engineers to learn, practice, and master CI/CD pipeline construction — from scratch to production-ready.
 
